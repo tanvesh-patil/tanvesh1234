@@ -17,7 +17,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanveshpatil/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanveshpatil45@gmail.com)
-[![Mobile](https://img.shields.io/badge/Mobile-%2B91%20XXXXX%20XXXXX-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919870930011)
+[![Mobile](https://img.shields.io/badge/Mobile-%2B91%98709%30011-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919870930011)
 
 </div>
 
