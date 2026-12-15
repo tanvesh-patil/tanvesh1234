@@ -26,15 +26,15 @@
 
 ## 🟢 Open to Work
 
-> **Looking for:** Solutions Architect · Automation Engineer · ServiceNow ITSM/ITOM Consultant · AIOps / Presales Engineer
-> **Locations:** Mumbai · Pune · Bengaluru · Remote · Open to international relocation (incl. Canada)
+> **Looking for:** AIOPS Automation Engineer · Site Reliablity Engineer · AIOps / Presales Engineer
+> **Locations:** Mumbai · Pune · Chennai · Hyderabad · Remote · Open to international relocation (incl. Canada)
 > **Best fit:** GCCs (pharma, BFSI, retail, logistics), consulting firms, and product companies building automation & AIOps
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Solutions Architect and Automation Engineer with 6+ years** of experience designing and delivering enterprise **AIOps, ITSM and automation** solutions for EU clients across **pharma, retail, automotive and logistics**.
+I'm a **Solutions Architect and AIOPS Automation Engineer with 6+ years** of experience designing and delivering enterprise **AIOps, ITSM and automation** solutions for EU clients across **pharma, retail, automotive and logistics**.
 
 I sit between the customer and the engineering team: scoping the problem, designing the solution, building the automation, and proving the business value.
 
@@ -52,7 +52,7 @@ I sit between the customer and the engineering team: scoping the problem, design
 |---|---|
 | ⚙️ Automation improvement delivered | **~32%** |
 | 🧑‍🔧 Reduction in manual intervention | **30–35%** |
-| 💰 ROI modelled in presales proposals | **25–40%** |
+| 💰 ROI modelled in presales proposals | **25–30%** |
 | 🌍 Client base | **EU enterprises** across 4 industries |
 | ⏳ Experience | **6+ years** |
 
@@ -90,6 +90,7 @@ I sit between the customer and the engineering team: scoping the problem, design
 | Area | Level |
 |---|---|
 | ServiceNow ITSM / ITOM, AIOps solution design | **Core strength** |
+| Observability, Monitoring, Incident Management | 
 | Java / Spring Boot, Angular, Groovy | **Strong** |
 | Jenkins CI/CD, Pentaho ETL | **Strong** |
 | Azure | **Certified** |
