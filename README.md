@@ -7,7 +7,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Tanvesh%20Patil&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Solutions%20Architect%20%7C%20Automation%20Engineer%20%7C%20AIOps%20%26%20ITSM&descAlignY=60&descSize=18" width="100%" alt="Tanvesh Patil banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=700&lines=Automating+enterprise+IT+operations+at+scale;ServiceNow+ITSM+%2F+ITOM+%7C+AIOps+%7C+Java+Spring+Boot;6%2B+years+delivering+for+EU+enterprise+clients;Open+to+new+opportunities+%E2%80%94+Mumbai+%7C+Pune+%7C+Bengaluru+%7C+Global" alt="Typing SVG" />
